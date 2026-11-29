@@ -5,7 +5,7 @@ using Biblioteca.Domain.Entities;
 
 namespace Biblioteca.Application.Services
 {
-    public class AutorService
+    public class AutorService : IAutorService
     {
         // Dependência responsável pelas operações de persistência de autores.
         private readonly IAutorRepository _autorRepository;

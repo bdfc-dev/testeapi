@@ -1,4 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using Biblioteca.Application.Interfaces;
 using Biblioteca.Application.Services;
 using Biblioteca.Domain.Entities;
 using Biblioteca.API.DTOs;
@@ -11,10 +12,10 @@ namespace Biblioteca.API.Controllers
     public class AutorController : ControllerBase
     {
         // Serviço responsável pelas operações relacionadas aos autores.
-        private readonly AutorService _autorService;
+        private readonly IAutorService _autorService;
 
         // Recebe o serviço por meio da injeção de dependência.
-        public AutorController(AutorService autorService)
+        public AutorController(IAutorService autorService)
         {
             _autorService = autorService;
         }

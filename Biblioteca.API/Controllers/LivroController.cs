@@ -1,8 +1,9 @@
 ﻿
-using Microsoft.AspNetCore.Mvc;
+using Biblioteca.API.DTOs;
+using Biblioteca.Application.Interfaces;
 using Biblioteca.Application.Services;
 using Biblioteca.Domain.Entities;
-using Biblioteca.API.DTOs;
+using Microsoft.AspNetCore.Mvc;
 using System.Linq;
 
 namespace Biblioteca.API.Controllers
@@ -12,10 +13,10 @@ namespace Biblioteca.API.Controllers
     public class LivroController : ControllerBase
     {
         // Serviço responsável por intermediar as operações relacionadas aos livros.
-        private readonly LivroService _livroService;
+        private readonly ILivroService _livroService;
 
         // Recebe o serviço por meio da injeção de dependência.
-        public LivroController(LivroService livroService)
+        public LivroController(ILivroService livroService)
         {
             _livroService = livroService;
         }

@@ -22,8 +22,8 @@ builder.Services.AddDbContext<BibliotecaContext>(options =>
 builder.Services.AddScoped<IAutorRepository, AutorRepository>();
 builder.Services.AddScoped<ILivroRepository, LivroRepository>();
 
-builder.Services.AddScoped<AutorService>();
-builder.Services.AddScoped<LivroService>();
+builder.Services.AddScoped<IAutorService, AutorService>();
+builder.Services.AddScoped<ILivroService, LivroService>();
 
 var app = builder.Build();
 

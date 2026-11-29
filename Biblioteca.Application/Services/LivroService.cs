@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 namespace Biblioteca.Application.Services
 {
 
-    public class LivroService
+    public class LivroService : ILivroService
     {
         // Dependência responsável pelo acesso às operações de persistência dos livros.
         private readonly ILivroRepository _livroRepository;
